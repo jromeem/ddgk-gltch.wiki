@@ -1,5 +1,4 @@
-## Basics
-### Setting up your canvas
+## Setting up your canvas
 `PImage img1 = size(a, b);`  
 
 `a` - width of your canvas
@@ -12,8 +11,7 @@ void setup()
   size(400, 400);
 }
 ```
----
-### Loading and displaying an image
+## Loading and displaying an image
 `PImage img1 = loadImage(a);`
 
 `a` - the path of the image file
@@ -42,8 +40,7 @@ void setup()
   image(apples, 0, 0);
 }
 ```
----
-### Using `ImageMode`  
+## Using `ImageMode`  
 `imageMode(a);`
 
 `a` - The desired image mode 
@@ -57,8 +54,7 @@ void setup()
   image(apples, 100, 100, 300, 300);
 }
 ```
----
-### Resizing an image  
+## Resizing an image  
 `img.resize(a, b);`
 
 `a` - the new width of the image
@@ -74,7 +70,6 @@ void setup()
   image(apples, 250, 250);
 }
 ```
----
 ## Draw Loop + Animation
 Everything within `setup()` is run once. And everything within `draw()` is run multiple times. You can achieve the illusion of animation by changing the values within the `draw()` loop. The commands in `setup()` always run before `draw()` starts running.
 
@@ -102,10 +97,5 @@ void draw()
   positonX = positonX + 1;
 }
 ```
-## Shifting
-
-## Pixelating
-
-## Offsetting
-
-## Channel Shifting
+## Repeating Wall & Looping
+For loops
