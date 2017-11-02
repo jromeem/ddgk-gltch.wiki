@@ -3,7 +3,7 @@ Instantiating an object of the `Glitcher` class uses a `PImage` type.
 
 ```
 PImage img = loadImage("images/apples.jpg");
-Glitcher g = new Glitcher(img); 
+Glitcher glitch = new Glitcher(img); 
 ```
 
 From there you can use the instance to glitch the image with the following glitching methods: shifting, pixelating, offseting, pixel sorting, channel shifting.
