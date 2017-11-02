@@ -1,3 +1,24 @@
+## About / Setup
+Instantiating an object of the `Glitcher` class uses a `PImage` type.
+
+```
+PImage img = loadImage("images/apples.jpg");
+Glitcher g = new Glitcher(img); 
+```
+
+From there you can use the instance to glitch the image with the following glitching methods: shifting, pixelating, offseting, pixel sorting, channel shifting.
+
+```
+glitch.shiftSegment(10, 20, 30);
+```
+
+The `image` method is also overloaded to take in a `Glitcher` instance to display it to the canvas:
+
+```
+image(glitch, 0, 0);
+``` 
+
+
 ## Shifting
 Shifting a segment of an image horizontally
 
@@ -65,7 +86,6 @@ void setup()
 }
 ```
 ## Pixelating
-
 
 ## Offsetting
 
