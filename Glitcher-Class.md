@@ -105,7 +105,7 @@ void setup()
   // create a new glitcher object using img1
   glitch = new Glitcher(img1);
 
-  // shift the segment
+  // pixelate the image
   glitch.pixelate(50);
   
   // display the resulting glitched image
@@ -140,7 +140,7 @@ void setup()
   // create a new glitcher object using img1
   glitch = new Glitcher(img1);
 
-  // shift the segment
+  // offset a part of the image
   glitch.offset(30, 40, 20, 20, 15);
   
   // display the resulting glitched image
@@ -175,7 +175,7 @@ void setup()
   // create a new glitcher object using img1
   glitch = new Glitcher(img1);
 
-  // shift the segment
+  // pixel sort the image
   glitch.pixelSort(0, 200);
   
   // display the resulting glitched image
