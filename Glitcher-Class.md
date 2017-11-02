@@ -86,7 +86,100 @@ void setup()
 }
 ```
 ## Pixelating
+`glitch.pixelate(a);`
 
+`a` - amount to pixelate the image
+
+```
+PImage img1;
+Glitcher glitch;
+
+void setup()
+{
+  // set the canvas size
+  size(400, 400);
+  
+  // load an image
+  img1 = loadImage("images/apples.jpg");
+  
+  // create a new glitcher object using img1
+  glitch = new Glitcher(img1);
+
+  // shift the segment
+  glitch.pixelate(50);
+  
+  // display the resulting glitched image
+  image(glitch, 0, 0);
+}
+```
 ## Offsetting
+`glitch.offset(a, b, c, d, e);`
 
+`a` - x-cordinate anchor of the area to offset
+
+`b` - y-cordinate anchor of the area to offset
+
+`c` - width of the area to offset
+
+`d` - height of the are to offset
+
+`e` - amount to offset
+
+```
+PImage img1;
+Glitcher glitch;
+
+void setup()
+{
+  // set the canvas size
+  size(400, 400);
+  
+  // load an image
+  img1 = loadImage("images/apples.jpg");
+  
+  // create a new glitcher object using img1
+  glitch = new Glitcher(img1);
+
+  // shift the segment
+  glitch.offset(30, 40, 20, 20, 15);
+  
+  // display the resulting glitched image
+  image(glitch, 0, 0);
+}
+```
+## Pixel Sorting
+`glitch.pixelSort(a, b);`
+
+`a` - pixel sorting mode; one of three values:
+
+- `0` - sorting by blackness threshold
+
+- `1` - sorting by brightness threshold
+
+- `2` - sorting by whiteness threshold
+
+`b` - threshold value (between 0 - 1000)
+
+```
+PImage img1;
+Glitcher glitch;
+
+void setup()
+{
+  // set the canvas size
+  size(400, 400);
+  
+  // load an image
+  img1 = loadImage("images/apples.jpg");
+  
+  // create a new glitcher object using img1
+  glitch = new Glitcher(img1);
+
+  // shift the segment
+  glitch.pixelSort(0, 200);
+  
+  // display the resulting glitched image
+  image(glitch, 0, 0);
+}
+```
 ## Channel Shifting
